@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      2.109600067138672,
+      7.582699775695801,
+      2.109600067138672
+    ],
+    "bounds_min": [
+      -2.109600067138672,
+      -1.4194799661636353,
+      -2.109600067138672
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 15.23991584777832,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      3.0816099643707275,
+      0.0
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 19,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 15.23991584777832,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 10904,
+    "vertex_count": 5532,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 175168,
+    "path": "\\\\?\\C:\\github\\eco-intent\\nuytsia-floribunda\\dist\\nuytsia-floribunda.10d",
+    "sha256": "78c71f56e42f21735f4c116d62e9606d57f1ab1b1d6964fa17251b9c4aa219d5"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 141805,
+      "camera_distance_applied": 15.23991584777832,
+      "camera_distance_requested": 15.23991584777832,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        3.0816099643707275,
+        0.0
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "c92ffe242e83909e075a63faf399e60121985a291e339b1d888958944a7471f3",
+      "width": 2048
+    },
+    {
+      "bytes": 144770,
+      "camera_distance_applied": 15.23991584777832,
+      "camera_distance_requested": 15.23991584777832,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        3.0816099643707275,
+        0.0
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "305d53cbbc435aa9bed7684d48e1534d0b25317cb292456ce0f99b959c142c10",
+      "width": 2048
+    },
+    {
+      "bytes": 147396,
+      "camera_distance_applied": 15.23991584777832,
+      "camera_distance_requested": 15.23991584777832,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        3.0816099643707275,
+        0.0
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "f55fd86184d67a06dc410e095b7f9cbf823e809b87d0616e130583c690e6c56f",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-27",
+  "slug": "nuytsia-floribunda",
+  "inspected_by_generator": false
+}

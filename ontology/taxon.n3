@@ -1,0 +1,23 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/nuytsia-floribunda> a eco:FloraSpecimen ;
+    dct:title "Western Australian Christmas Tree" ;
+    dwc:scientificName "Nuytsia floribunda" ;
+    dwc:vernacularName "Western Australian Christmas tree" ;
+    dwc:kingdom "Plantae" ;
+    dwc:order "Santalales" ;
+    dwc:family "Loranthaceae" ;
+    eco:bodyPlan "tree" ;
+    eco:adultHeightM "8.0"^^xsd:decimal ;
+    eco:adultMassKg "180.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:subterraneanNetwork true ;
+    eco:nonViolent true ;
+    eco:wavelengthNm "590.0"^^xsd:decimal ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/nuytsia-floribunda#socket_root_or_mycelium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/nuytsia-floribunda#socket_pollinator_or_substrate> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/nuytsia-floribunda#socket_inflorescence_or_cap> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/nuytsia-floribunda#socket_inspect> .
